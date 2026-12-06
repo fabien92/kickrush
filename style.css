@@ -1,0 +1,19 @@
+:root { color-scheme: light dark; }
+body {
+  margin: 0;
+  font: 17px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background: #F6F7FB;
+  color: #222222;
+}
+main { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+h1 { font-weight: 700; font-size: 1.7rem; margin: 2.5rem 0 0.25rem; }
+h2 { font-size: 1.1rem; margin: 1.75rem 0 0.25rem; }
+a { color: #1F4FA8; }
+.date, .languages { color: #5A6275; }
+section + section { border-top: 1px solid #DDE1EA; margin-top: 3rem; }
+@media (prefers-color-scheme: dark) {
+  body { background: #0B1028; color: #EEF0F7; }
+  a { color: #F5C842; }
+  .date, .languages { color: #A9B0C2; }
+  section + section { border-top-color: #2A3150; }
+}
